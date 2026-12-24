@@ -1,0 +1,10 @@
+/teslim/
+/docs/
+/_backup/
+
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log

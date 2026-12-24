@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <!-- Transparent background pattern (Item 2): very low opacity book shapes -->
+  <g fill="none" stroke="#A16207" stroke-width="1.5" opacity="0.10">
+    <path d="M40 40 c-8 -6 -18 -6 -22 -3 v20 c4 -3 14 -3 22 3 c8 -6 18 -6 22 -3 v-20 c-4 -3 -14 -3 -22 3 z"/>
+    <path d="M40 40 v20"/>
+    <path d="M120 120 c-8 -6 -18 -6 -22 -3 v20 c4 -3 14 -3 22 3 c8 -6 18 -6 22 -3 v-20 c-4 -3 -14 -3 -22 3 z"/>
+    <path d="M120 120 v20"/>
+  </g>
+</svg>
